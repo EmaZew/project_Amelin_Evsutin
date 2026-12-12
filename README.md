@@ -160,9 +160,18 @@ These commands operate on the legacy Binance project paths and should not be con
 - `results_hyperliquid/metrics_summary.csv` — main strategy comparison.
 - `results_hyperliquid/sensitivity_table.csv` and `sensitivity_full.csv` — Adaptive GBM window / update-interval sensitivity.
 - `results_hyperliquid_fees/fee_comparison.csv` and `fee_sensitivity_full.csv` — fee stress tests.
-- `figures/` — saved strategy and market-data figures.
+- `figures/` — supplementary figures from the legacy Binance experiments.
+- `figures_hyperliquid/` — figures for the main Hyperliquid research: OOS equity curves, the Adaptive GBM 720h/3h collateral corridor, and fee-sensitivity advantage. Each figure is saved as both PNG and PDF.
 - `data/hyperliquid/coverage.json` — source-data coverage and quality audit.
 - `results_hyperliquid/protocol.json` — run conventions and data summary.
+
+To regenerate the Hyperliquid figures from the included result CSVs (no backtest rerun or data download required), run from the repository root:
+
+```bash
+python plots_hyperliquid.py
+```
+
+This writes the six files in `figures_hyperliquid/`. The legacy `plots.py` command continues to generate supplementary Binance figures in `figures/`.
 
 ## Whitepaper
 
