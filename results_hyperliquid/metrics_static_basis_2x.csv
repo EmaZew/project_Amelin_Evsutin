@@ -1,0 +1,2 @@
+strategy,accumulated_return,oos_return,sharpe_is,sharpe_oos,sharpe_full,max_drawdown,oos_max_drawdown,fees_paid,turnover,rebalances,rebalances_oos,forced_size_changes,zero_margin_bars,mean_alpha_oos
+static_basis_2x,0.008104567991522149,0.008835677315623736,0.032993298806614564,0.9814943874559395,0.21576827831730508,-0.03806299171995642,-0.0022307298245829443,12.828002028915723,2.308197548589479,0,,1,0,0.6048383102391897

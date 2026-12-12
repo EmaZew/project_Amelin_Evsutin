@@ -1,0 +1,20 @@
+,value
+bars_hourly,8760
+start,2025-01-01 00:00:00+00:00
+end,2025-12-31 23:00:00+00:00
+missing_spot_hours,0
+eth_price_start,3363.7
+eth_price_end,2971.64
+eth_price_min,1385.05
+eth_price_max,4956.78
+hourly_vol_ann_pct,72.50284168779508
+funding_events,1095
+funding_mean_8h_pct,0.0045011132420091325
+funding_min_8h_pct,-0.025120999999999997
+funding_max_8h_pct,0.01
+funding_neg_share_pct,16.164383561643834
+funding_ann_apr_pct,4.928719
+basis_mean_pct,-0.043422189872874155
+basis_std_pct,0.012921228245236992
+basis_min_pct,-0.2540655713733646
+basis_max_pct,0.16091557349749472

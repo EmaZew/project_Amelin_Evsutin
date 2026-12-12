@@ -1,0 +1,9 @@
+{
+  "LEV_LOW_VOL": 2.0,
+  "LEV_HIGH_VOL": 1.0,
+  "VOL_LAMBDA": 0.94,
+  "WARMUP_HOURS": 2160,
+  "TAU_LOW_Q": 0.4,
+  "TAU_HIGH_Q": 0.7,
+  "REBALANCE_BAND": 1.5
+}

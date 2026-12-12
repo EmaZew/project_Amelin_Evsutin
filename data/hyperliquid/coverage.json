@@ -1,0 +1,67 @@
+{
+  "start": "2025-07-01 00:00:00+00:00",
+  "end_exclusive": "2026-07-01 00:00:00+00:00",
+  "sources": [
+    "ironflow/hyperliquid-candles-1h",
+    "ironflow/hyperliquid-funding",
+    "ironflow/hyperliquid-open-interest"
+  ],
+  "aave_pool": "aa70268e-4b52-42bf-a116-608b370f9501",
+  "series": {
+    "spot": {
+      "rows": 8760,
+      "expected": 8760,
+      "missing": 0,
+      "duplicates": 0,
+      "off_grid": 0,
+      "first_missing": [],
+      "first": "2025-07-01 00:00:00+00:00",
+      "last": "2026-06-30 23:00:00+00:00",
+      "invalid_prices": 0
+    },
+    "perp": {
+      "rows": 8760,
+      "expected": 8760,
+      "missing": 0,
+      "duplicates": 0,
+      "off_grid": 0,
+      "first_missing": [],
+      "first": "2025-07-01 00:00:00+00:00",
+      "last": "2026-06-30 23:00:00+00:00",
+      "invalid_prices": 0
+    },
+    "funding": {
+      "rows": 8760,
+      "expected": 8760,
+      "missing": 0,
+      "duplicates": 0,
+      "off_grid": 0,
+      "first_missing": [],
+      "first": "2025-07-01 00:00:00+00:00",
+      "last": "2026-06-30 23:00:00+00:00",
+      "timestamp_offset_over_60s": 2,
+      "invalid_rates": 0
+    },
+    "mark": {
+      "rows": 8760,
+      "expected": 8760,
+      "missing": 0,
+      "duplicates": 0,
+      "off_grid": 0,
+      "first_missing": [],
+      "first": "2025-07-01 00:00:00+00:00",
+      "last": "2026-06-30 23:00:00+00:00",
+      "invalid_prices": 41
+    },
+    "aave": {
+      "rows": 365,
+      "expected": 365,
+      "missing": 0,
+      "duplicates": 0,
+      "off_grid": 0,
+      "first_missing": [],
+      "first": "2025-07-01 00:00:00+00:00",
+      "last": "2026-06-30 00:00:00+00:00"
+    }
+  }
+}

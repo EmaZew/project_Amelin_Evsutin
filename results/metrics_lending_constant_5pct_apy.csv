@@ -1,0 +1,2 @@
+strategy,accumulated_return,apy,cagr,sharpe,sharpe_is,sharpe_oos,sharpe_full,max_drawdown,fees_paid,turnover
+lending_constant_5pct_apy,0.04999999999943383,0.04999999999943383,0.04999999999943383,,,,,0.0,0.0,0.0

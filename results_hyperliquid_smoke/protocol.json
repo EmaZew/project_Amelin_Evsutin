@@ -1,0 +1,22 @@
+{
+  "rows": 8760,
+  "is_rows": 4416,
+  "oos_rows": 4344,
+  "funding_apr": 0.0743174082,
+  "funding_apr_is": 0.10927579299728261,
+  "funding_apr_oos": 0.03877960266022099,
+  "negative_funding_fraction": 0.17374429223744292,
+  "mean_aave_apy": 0.03630110301369863,
+  "median_spot_hourly_notional_proxy": 556626.0984849989,
+  "capital": 10000.0,
+  "spot_fee": 0.0007,
+  "perp_fee": 0.00045,
+  "max_leverage": 25.0,
+  "theta_proxy": 0.04,
+  "venue_documented_theta": 0.02,
+  "price": "hourly closes, perp close proxy for mark",
+  "timestamp": "bar open label; execution at close",
+  "funding": "hourly event in bar, applied at close by SimplePerpEntity",
+  "between_updates": "hold",
+  "smoke": true
+}
